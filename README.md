@@ -20,5 +20,5 @@ The button reloads the newest published list. The "Live status" links open the a
 
 - Statuses are a snapshot. Confirm with the airline before travelling.
 - Montréal's board may not have listed every Wednesday evening flight yet.
-- Seats and prices were not checked.
+- Seats were not checked. Package prices are Transat's lowest listed per-adult prices at 1:35 p.m. ET on December 29.
 - This is an unofficial page, not run by any airline or airport.
