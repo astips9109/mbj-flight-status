@@ -18,7 +18,7 @@ The page also links to live arrivals boards for Kingston, Grand Cayman, Punta Ca
 
 ## Limits
 
-- The page does not update itself.
+- The statuses are a snapshot. The refresh button shows live plane positions from [adsb.lol](https://www.adsb.lol/) (ODbL), not new delays or cancellations.
 - Times come from Flightradar24, not from the airlines. Confirm with the airline before travelling.
 - Extra or charter flights could be missing.
 - This is an unofficial page, not run by any airline or airport.

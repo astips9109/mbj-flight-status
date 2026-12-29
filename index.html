@@ -28,12 +28,13 @@ footer{margin-top:36px;padding:24px 0 40px;border-top:1px solid var(--line);colo
 @media(max-width:640px){thead{display:none}tr{display:grid;grid-template-columns:104px 1fr;border-top:1px solid var(--line);padding:14px 0;gap:4px 12px}tr.x{padding-inline:12px;background:var(--badbg)}td,tr.x td:first-child{border:0;padding:0}td.t{grid-row:1/5;grid-column:1}td:not(.t){grid-column:2}td[data-l]::before{content:attr(data-l) " ";color:var(--soft)}td[data-l] small{display:inline}}
 ul.b{margin:0;padding-left:20px;max-width:75ch}ul.b li+li{margin-top:8px}
 ul.d{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:0 28px}ul.d li{border-top:1px solid var(--line);padding:14px 0}ul.d a{font-weight:700}ul.d small{display:block;font-size:14px;color:var(--soft)}ul.d small.late{color:var(--late)}
+.r{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin-bottom:12px}.r button{font:700 16px/1.2 inherit;font-family:inherit;padding:12px 18px;min-height:44px;border:0;border-radius:6px;background:var(--sea);color:#fff;cursor:pointer}.r button:disabled{opacity:.6;cursor:default}.r button:focus-visible{outline:3px solid var(--late);outline-offset:2px}.r p{color:var(--soft);font-size:15px;max-width:62ch}td small.live{color:var(--link);font-weight:500}
 </style></head><body>
 <header><div class="w">
 <h1>All 14 Canada to Montego Bay flights are still on for Wednesday</h1>
 <p>Nonstop departures, Wednesday, December 30, 2026. One is already delayed: WestJet’s extra Montréal flight, WS4204, is now estimated to leave an hour late. Expect late arrivals on the rest too, because airlines are still flying around Cuba.</p>
 <div class="k"><div><span class="n">5</span>estimated to leave on time</div><div><span class="n">8</span>scheduled, no estimate yet</div><div><span class="n">1</span>delayed</div><div><span class="n">0</span>cancelled</div></div>
-<p>Checked between 12:37 and 12:43 p.m. ET on Tuesday, December 29. This page is a snapshot and does not update itself. Select a flight number for its live status.</p>
+<p>Checked between 12:37 and 12:43 p.m. ET on Tuesday, December 29. The statuses are a snapshot. Use the refresh button to see where the planes are now, or select a flight number for its full live status.</p>
 </div></header>
 <main class="w">
 <section><h2>The data in brief</h2><ul class="b">
@@ -42,21 +43,22 @@ ul.d{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-column
 <li><strong>What is less clear:</strong> late departures were common before the strike too, so the data does not show that Cuba is causing them. It is a small sample, and wind also changes flight times.</li>
 </ul></section>
 <section><h2>Departures</h2>
+<div class="r"><button type="button" id="go">Refresh live positions</button><p id="msg" role="status">Shows where each plane is right now. It cannot show new delays or cancellations.</p></div>
 <table><thead><tr><th>Scheduled</th><th>From</th><th>Flight</th><th>Status</th><th>Due in Montego Bay</th><th>Same flight on Tuesday</th></tr></thead><tbody>
-<tr><td class="t">7:00 a.m.</td><td>Toronto Pearson</td><td><a href="https://www.flightradar24.com/data/flights/ts516">TS516</a> <small>Air Transat</small></td><td class="s">Scheduled</td><td data-l="Due">11:15 a.m.</td><td data-l="Tuesday:">Landed 31 min late</td></tr>
-<tr><td class="t">7:30 a.m.</td><td>Montréal-Trudeau</td><td><a href="https://www.flightradar24.com/data/flights/ts484">TS484</a> <small>Air Transat</small></td><td class="s">Scheduled</td><td data-l="Due">12:05 p.m.</td><td data-l="Tuesday:">No flight</td></tr>
-<tr><td class="t">8:00 a.m.</td><td>Toronto Pearson</td><td><a href="https://www.flightradar24.com/data/flights/ws2672">WS2672</a> <small>WestJet</small></td><td class="s ok">On time</td><td data-l="Due">12:25 p.m.</td><td data-l="Tuesday:">Expected 51 min late</td></tr>
-<tr><td class="t">8:00 a.m.</td><td>Montréal-Trudeau</td><td><a href="https://www.flightradar24.com/data/flights/ws2914">WS2914</a> <small>WestJet</small></td><td class="s ok">On time</td><td data-l="Due">1:00 p.m.</td><td data-l="Tuesday:"><span class="s bad">Cancelled</span></td></tr>
-<tr><td class="t">8:25 a.m.</td><td>Toronto Pearson</td><td><a href="https://www.flightradar24.com/data/flights/ac1804">AC1804</a> <small>Air Canada</small></td><td class="s">Scheduled</td><td data-l="Due">12:50 p.m.</td><td data-l="Tuesday:">Expected 1 h 3 min late</td></tr>
-<tr><td class="t">8:35 a.m.</td><td>Montréal-Trudeau</td><td><a href="https://www.flightradar24.com/data/flights/ac1834">AC1834</a> <small>Air Canada</small></td><td class="s">Scheduled</td><td data-l="Due">1:25 p.m.</td><td data-l="Tuesday:">No flight</td></tr>
-<tr><td class="t">9:00 a.m.</td><td>Montréal-Trudeau</td><td><a href="https://www.flightradar24.com/data/flights/ws4204">WS4204</a> <small>WestJet, extra flight</small></td><td><span class="s late">Now 10:00 a.m.</span> <small>1 hour late</small></td><td data-l="Due">No new time yet <small>Scheduled 2:00 p.m.</small></td><td data-l="Tuesday:">No flight</td></tr>
-<tr><td class="t">9:10 a.m.</td><td>Toronto Pearson</td><td><a href="https://www.flightradar24.com/data/flights/pd747">PD747</a> <small>Porter</small></td><td class="s ok">On time</td><td data-l="Due">1:22 p.m.</td><td data-l="Tuesday:">Expected 1 h 58 min late</td></tr>
-<tr><td class="t">9:10 a.m.</td><td>Toronto Pearson</td><td><a href="https://www.flightradar24.com/data/flights/f82648">F82648</a> <small>Flair</small></td><td class="s">Scheduled</td><td data-l="Due">1:30 p.m.</td><td data-l="Tuesday:">Expected 8 min late</td></tr>
-<tr><td class="t">9:20 a.m.</td><td>Toronto Pearson</td><td><a href="https://www.flightradar24.com/data/flights/ws2566">WS2566</a> <small>WestJet</small></td><td class="s">Scheduled</td><td data-l="Due">1:45 p.m.</td><td data-l="Tuesday:">Expected 18 min late</td></tr>
-<tr><td class="t">9:00 a.m.<small>Edmonton time (11 a.m. ET)</small></td><td>Edmonton</td><td><a href="https://www.flightradar24.com/data/flights/ws2230">WS2230</a> <small>WestJet</small></td><td class="s ok">On time</td><td data-l="Due">4:30 p.m.</td><td data-l="Tuesday:">No flight</td></tr>
-<tr><td class="t">12:55 p.m.</td><td>Toronto Pearson</td><td><a href="https://www.flightradar24.com/data/flights/ac1806">AC1806</a> <small>Air Canada</small></td><td class="s">Scheduled</td><td data-l="Due">5:20 p.m.</td><td data-l="Tuesday:">No flight</td></tr>
-<tr><td class="t">2:10 p.m.</td><td>Ottawa</td><td><a href="https://www.flightradar24.com/data/flights/pd741">PD741</a> <small>Porter</small></td><td class="s ok">On time</td><td data-l="Due">6:54 p.m.</td><td data-l="Tuesday:">No flight</td></tr>
-<tr><td class="t">3:10 p.m.</td><td>Toronto Pearson</td><td><a href="https://www.flightradar24.com/data/flights/ws2568">WS2568</a> <small>WestJet</small></td><td class="s">Scheduled</td><td data-l="Due">7:35 p.m.</td><td data-l="Tuesday:">No flight</td></tr>
+<tr data-f="TS516" data-d="2026-12-30T07:00:00-05:00"><td class="t">7:00 a.m.</td><td>Toronto Pearson</td><td><a href="https://www.flightradar24.com/data/flights/ts516">TS516</a> <small>Air Transat</small></td><td class="s">Scheduled</td><td data-l="Due">11:15 a.m.</td><td data-l="Tuesday:">Landed 31 min late</td></tr>
+<tr data-f="TS484" data-d="2026-12-30T07:30:00-05:00"><td class="t">7:30 a.m.</td><td>Montréal-Trudeau</td><td><a href="https://www.flightradar24.com/data/flights/ts484">TS484</a> <small>Air Transat</small></td><td class="s">Scheduled</td><td data-l="Due">12:05 p.m.</td><td data-l="Tuesday:">No flight</td></tr>
+<tr data-f="WS2672" data-d="2026-12-30T08:00:00-05:00"><td class="t">8:00 a.m.</td><td>Toronto Pearson</td><td><a href="https://www.flightradar24.com/data/flights/ws2672">WS2672</a> <small>WestJet</small></td><td class="s ok">On time</td><td data-l="Due">12:25 p.m.</td><td data-l="Tuesday:">Expected 51 min late</td></tr>
+<tr data-f="WS2914" data-d="2026-12-30T08:00:00-05:00"><td class="t">8:00 a.m.</td><td>Montréal-Trudeau</td><td><a href="https://www.flightradar24.com/data/flights/ws2914">WS2914</a> <small>WestJet</small></td><td class="s ok">On time</td><td data-l="Due">1:00 p.m.</td><td data-l="Tuesday:"><span class="s bad">Cancelled</span></td></tr>
+<tr data-f="AC1804" data-d="2026-12-30T08:25:00-05:00"><td class="t">8:25 a.m.</td><td>Toronto Pearson</td><td><a href="https://www.flightradar24.com/data/flights/ac1804">AC1804</a> <small>Air Canada</small></td><td class="s">Scheduled</td><td data-l="Due">12:50 p.m.</td><td data-l="Tuesday:">Expected 1 h 3 min late</td></tr>
+<tr data-f="AC1834" data-d="2026-12-30T08:35:00-05:00"><td class="t">8:35 a.m.</td><td>Montréal-Trudeau</td><td><a href="https://www.flightradar24.com/data/flights/ac1834">AC1834</a> <small>Air Canada</small></td><td class="s">Scheduled</td><td data-l="Due">1:25 p.m.</td><td data-l="Tuesday:">No flight</td></tr>
+<tr data-f="WS4204" data-d="2026-12-30T09:00:00-05:00"><td class="t">9:00 a.m.</td><td>Montréal-Trudeau</td><td><a href="https://www.flightradar24.com/data/flights/ws4204">WS4204</a> <small>WestJet, extra flight</small></td><td><span class="s late">Now 10:00 a.m.</span> <small>1 hour late</small></td><td data-l="Due">No new time yet <small>Scheduled 2:00 p.m.</small></td><td data-l="Tuesday:">No flight</td></tr>
+<tr data-f="PD747" data-d="2026-12-30T09:10:00-05:00"><td class="t">9:10 a.m.</td><td>Toronto Pearson</td><td><a href="https://www.flightradar24.com/data/flights/pd747">PD747</a> <small>Porter</small></td><td class="s ok">On time</td><td data-l="Due">1:22 p.m.</td><td data-l="Tuesday:">Expected 1 h 58 min late</td></tr>
+<tr data-f="F82648" data-d="2026-12-30T09:10:00-05:00"><td class="t">9:10 a.m.</td><td>Toronto Pearson</td><td><a href="https://www.flightradar24.com/data/flights/f82648">F82648</a> <small>Flair</small></td><td class="s">Scheduled</td><td data-l="Due">1:30 p.m.</td><td data-l="Tuesday:">Expected 8 min late</td></tr>
+<tr data-f="WS2566" data-d="2026-12-30T09:20:00-05:00"><td class="t">9:20 a.m.</td><td>Toronto Pearson</td><td><a href="https://www.flightradar24.com/data/flights/ws2566">WS2566</a> <small>WestJet</small></td><td class="s">Scheduled</td><td data-l="Due">1:45 p.m.</td><td data-l="Tuesday:">Expected 18 min late</td></tr>
+<tr data-f="WS2230" data-d="2026-12-30T09:00:00-07:00"><td class="t">9:00 a.m.<small>Edmonton time (11 a.m. ET)</small></td><td>Edmonton</td><td><a href="https://www.flightradar24.com/data/flights/ws2230">WS2230</a> <small>WestJet</small></td><td class="s ok">On time</td><td data-l="Due">4:30 p.m.</td><td data-l="Tuesday:">No flight</td></tr>
+<tr data-f="AC1806" data-d="2026-12-30T12:55:00-05:00"><td class="t">12:55 p.m.</td><td>Toronto Pearson</td><td><a href="https://www.flightradar24.com/data/flights/ac1806">AC1806</a> <small>Air Canada</small></td><td class="s">Scheduled</td><td data-l="Due">5:20 p.m.</td><td data-l="Tuesday:">No flight</td></tr>
+<tr data-f="PD741" data-d="2026-12-30T14:10:00-05:00"><td class="t">2:10 p.m.</td><td>Ottawa</td><td><a href="https://www.flightradar24.com/data/flights/pd741">PD741</a> <small>Porter</small></td><td class="s ok">On time</td><td data-l="Due">6:54 p.m.</td><td data-l="Tuesday:">No flight</td></tr>
+<tr data-f="WS2568" data-d="2026-12-30T15:10:00-05:00"><td class="t">3:10 p.m.</td><td>Toronto Pearson</td><td><a href="https://www.flightradar24.com/data/flights/ws2568">WS2568</a> <small>WestJet</small></td><td class="s">Scheduled</td><td data-l="Due">7:35 p.m.</td><td data-l="Tuesday:">No flight</td></tr>
 </tbody></table></section>
 <section class="why">
 <div><h2>Longer flights around Cuba</h2><p>A Canadian notice recommends that airlines stay out of Havana airspace until 6:59 p.m. ET on Thursday, December 31, so it covers all of Wednesday’s flights.</p><p>The due times above are the published ones and do not include the detour.</p><p><a href="https://aerocorner.com/news/canadian-airlines-cuba-airspace-reroutes-caribbean/">Aerocorner on the reroutes</a></p></div>
@@ -73,5 +75,32 @@ ul.d{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-column
 <li><a href="https://www.airportia.com/aruba/queen-beatrix-international-airport/arrivals/">Oranjestad (AUA)</a><small>Aruba</small></li>
 </ul></section>
 </main>
-<footer><div class="w"><p>This is an unofficial page, not run by any airline or airport. Montego Bay statuses and times come from Flightradar24, not from the airlines. “On time” means its estimated departure matches the schedule. “Scheduled” means no estimate is posted yet. Tuesday’s “expected” figures are for flights that were still in the air when this was checked. Confirm with your airline before leaving for the airport.</p><p>The list was built from last Wednesday’s arrivals in Montego Bay, then each flight was checked for December 30. WS4204 is a one-off that was added separately. Another extra or charter flight could be missing. Connecting itineraries are not included.</p></div></footer>
+<footer><div class="w"><p>This is an unofficial page, not run by any airline or airport. Montego Bay statuses and times come from Flightradar24, not from the airlines. “On time” means its estimated departure matches the schedule. “Scheduled” means no estimate is posted yet. Tuesday’s “expected” figures are for flights that were still in the air when this was checked. Confirm with your airline before leaving for the airport.</p><p>The list was built from last Wednesday’s arrivals in Montego Bay, then each flight was checked for December 30. WS4204 is a one-off that was added separately. Another extra or charter flight could be missing. Connecting itineraries are not included.</p><p>Live positions come from volunteers at <a href="https://www.adsb.lol/">adsb.lol</a> (Open Database License). A plane can be missing if no receiver picks it up.</p></div></footer>
+<script>
+(function(){
+var go=document.getElementById('go'),msg=document.getElementById('msg'),A={TS:'TSC',PD:'POE',WS:'WJA',AC:'ROU',F8:'FLE'};
+function call(f){return A[f.slice(0,2)]+f.slice(2)}
+function km(a,b){var r=Math.PI/180,x=Math.sin((18.5037-a)*r/2),y=Math.sin((-77.9134-b)*r/2);return 12742*Math.asin(Math.sqrt(x*x+Math.cos(a*r)*Math.cos(18.5037*r)*y*y))}
+function clock(){return new Date().toLocaleTimeString('en-CA',{hour:'numeric',minute:'2-digit',timeZone:'America/Toronto'})+' ET'}
+function latest(){return fetch(location.pathname,{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(t){
+var n=new DOMParser().parseFromString(t,'text/html');['header','ul.b','tbody'].forEach(function(s){var a=document.querySelector(s),b=n.querySelector(s);if(a&&b)a.replaceWith(document.importNode(b,true))})}).catch(function(){})}
+function where(p){var d=km(p.lat,p.lon),g=p.alt_baro==='ground';
+if(g)return d<15?'at Montego Bay airport':'on the ground, not at Montego Bay';
+return 'in the air, '+(Math.round(d/10)*10).toLocaleString('en-CA')+' km from Montego Bay'}
+go.addEventListener('click',function(){
+go.disabled=true;msg.textContent='Checking…';
+latest().then(function(){
+var rows=[].slice.call(document.querySelectorAll('tbody tr[data-f]')),c=new AbortController(),k=setTimeout(function(){c.abort()},15000);
+return fetch('https://api.adsb.lol/v2/callsign/'+rows.map(function(r){return call(r.dataset.f)}).join(','),{signal:c.signal,cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){
+clearTimeout(k);var by={},n=0,now=Date.now(),early=0,over=0;(j.ac||[]).forEach(function(p){if(p.flight&&p.lat!=null)by[p.flight.trim()]=p});
+rows.forEach(function(r){var d=Date.parse(r.dataset.d),p=by[call(r.dataset.f)],s='';
+if(now<d-36e5){early++;if(p)s='Earlier trip, not this one: '+where(p)}
+else if(now>d+504e5)over++;
+else if(p){s='Live: '+where(p);n++}else s='Live: no signal right now';
+[].forEach.call(r.querySelectorAll('.live'),function(e){e.remove()});
+if(s){var e=document.createElement('small');e.className='live';e.textContent=s;r.cells[3].appendChild(e)}});
+msg.textContent='Checked at '+clock()+'. '+(over===rows.length?'All of these flights were for December 30, so this list is over.':early===rows.length?'None of these flights has started yet. The first leaves at 7:00 a.m. ET on Wednesday.':n+' of these flights '+(n===1?'is':'are')+' showing a live position.')+' New delays and cancellations are not included.'})
+}).catch(function(){msg.textContent='Live positions could not be loaded. Try again in a minute, or select a flight number for its status.'}).then(function(){setTimeout(function(){go.disabled=false},8000)})
+})})();
+</script>
 </body></html>
